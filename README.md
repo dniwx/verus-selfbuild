@@ -1,6 +1,6 @@
 # verus-selfbuild
 
-Repository: <https://github.com/wind-666-max/verus-selfbuild>
+Repository: <https://github.com/dniwx/verus-selfbuild>
 
 A 20-case Verus dataset for studying how natural-language requirements, executable implementations, and formal specifications align. The current release is a **draft for review** (2026-12-26).
 
