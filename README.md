@@ -89,3 +89,17 @@ For CodeNet68 and CSP cases, `source_fields` names the source statement and impl
 ## Status
 
 `draft_for_review`: format and file naming were audited on 2026-12-26; see [FORMAT-AUDIT.md](FORMAT-AUDIT.md). Semantic labels and fidelity still need independent human review before the dataset is treated as a benchmark. The companion weekly report reports Carina runs on this set, but those results are not part of the dataset files.
+
+## Scope and cross-set mapping
+
+This repository contains the **selfbuilt 20** only. The companion report also uses a separate `unified20` set (from VeriContest; includes `lc2903`), which is **not** part of this repository.
+
+The Carina development cases mentioned in the report are not dataset ids. The CSP entries were derived from three of them:
+
+| Carina case | Function | Selfbuilt entry |
+|---|---|---|
+| `myCase9` | `total_candies` | `csp_total_candies` |
+| `myCase11` | `below_threshold` | `csp_below_threshold` |
+| `myCase12` | `contains_k` | `csp_contains_k` |
+
+`myCase5` (`count_opposite`) and `myCase8` (`max_passengers`) are audit examples only and are not in this repository.
