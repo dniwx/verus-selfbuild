@@ -45,11 +45,11 @@ The script checks all 20 `reference_proof.rs` files and prints `summary: 20/20 v
 - 8 VeriContest splits;
 - 9 CodeNet68 cases with newly written specifications/proofs;
 - 3 CSP cases with newly written specifications/proofs;
-- 12 cases have newly written reference specifications/proofs; 8 are split from VeriContest;
+- 12 cases are existing CodeNet/CSP problems with newly written reference specifications/proofs; 8 are split from VeriContest;
 - 9 cases contain a loop, 11 do not;
 - labels: 11 `correct`, 9 `incorrect`.
 
-The 20 cases do not overlap with `unified20`.
+The 20 cases do not overlap with `unified20`. No problem is newly invented; “newly written” refers only to the Verus specifications and proofs.
 
 ## Source fields
 
