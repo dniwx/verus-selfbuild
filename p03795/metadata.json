@@ -1,0 +1,29 @@
+{
+  "case_id": "p03795",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03795",
+  "entry": "solve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 3,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "d8355ef2b16d8c486737dc59b735225f04da561d6470220ad5809781370f8745",
+    "implementation.rs": "11600fa5d3e6a3ff434c159c96989a890c26f6ae3db8056ca152c636987a18bb",
+    "reference_spec.rs": "b858098f879dfd44fa38405e9d39b01f367319b6bb6e54387786bf03f3c44ccd",
+    "reference_proof.rs": "54bcd7d4f86a988d2a3244230438b05ce934d092ca135cd115b838d4ac17ed71"
+  },
+  "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；人为错误实现：退款用 (n+1)/15（正确应为 n/15）；label=incorrect。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

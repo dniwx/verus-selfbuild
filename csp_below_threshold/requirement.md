@@ -1,0 +1,1 @@
+Given a list of integers l and an integer threshold t, return true if every element of l is strictly less than t. For an empty list, return true. The list has at most 1000 elements, and all numbers are between -1000 and 1000.

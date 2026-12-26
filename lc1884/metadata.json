@@ -1,0 +1,32 @@
+{
+  "case_id": "lc1884",
+  "source_dataset": "VeriContest",
+  "source_id": "lc1884",
+  "entry": "two_egg_drop",
+  "has_loop": true,
+  "provenance": "split",
+  "adapted": false,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 4,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "8d54ba4a8c817a17cba15419b920d0b3297151ed6f3eec28430b60e3b534b5e7",
+    "implementation.rs": "062a6a941fd38490633be1a6b327b6e56e4bc5322a604e2873c8475b5b9dcb65",
+    "reference_spec.rs": "e1f5c4c4814f8a46e5ae3494e2cda61df7c59ced7d82ef1da29dec5fd519f082",
+    "reference_proof.rs": "c8bd2c4face626eccf71c65bbc1d710058a4e5a294288da0cbd54894d67b1524"
+  },
+  "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+  "source_fields": {
+    "requirement": "description",
+    "implementation": "code",
+    "reference_spec": "spec",
+    "reference_proof": "verified"
+  },
+  "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+}

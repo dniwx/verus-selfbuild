@@ -1,0 +1,29 @@
+{
+  "case_id": "p03962",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03962",
+  "entry": "solve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "f77345cc2cba75e71ff350d47e247c21558c2c2336d4b9b30f1c9b10f7bb87df",
+    "implementation.rs": "8e28fd7ac2498d0611e28765a6a82f6cc270462bb6e3527bc767916f7e4a3b63",
+    "reference_spec.rs": "09287ba196880350120df7a7fe84576139920112c73ea0b7713fa725157e177c",
+    "reference_proof.rs": "5160706f49e29fc5b47635c89ec413996688c0b5f55abbc8163f68cce5fa3050"
+  },
+  "notes": "题面来自 CodeNet68；reference_spec/reference_proof 新写；人为错误实现：重复判断漏掉 a==c；label=incorrect。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "p03060",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03060",
+  "entry": "solve",
+  "has_loop": true,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 3,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "28a21aa3c0cd2f866098d439d63bc2d335b47bbd547669d3d95579c3f9daca28",
+    "implementation.rs": "2eb1f349e0addd5df65162a201d1d0613f0617e4b3e975536ac1ba2f4b865fa7",
+    "reference_spec.rs": "15a38f688bd9df338505d190cef1eae072b46319e2f80a7acf23790ae4e93718",
+    "reference_proof.rs": "b25a5bc846ecad70c01ba513cf7dbba70af4055ff4071df464daf770bb74dbcc"
+  },
+  "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；implementation 为按正差额累加的改写版；label=correct。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

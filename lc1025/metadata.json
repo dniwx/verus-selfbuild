@@ -1,0 +1,32 @@
+{
+  "case_id": "lc1025",
+  "source_dataset": "VeriContest",
+  "source_id": "lc1025",
+  "entry": "divisor_game",
+  "has_loop": false,
+  "provenance": "split",
+  "adapted": false,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 9,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "4473a77089e0ddf4cc59e66c1dda4cfb7a0303a7f98f210a87bb166cd042cf67",
+    "implementation.rs": "4de6a7601267ac347a59420dbd6e939b41306b44eb9b6ab1f09a468dffd30e31",
+    "reference_spec.rs": "4b82de103d0ef549ec2fc5f51472894ee25888dfe766ef852d5e71af12dd0c1f",
+    "reference_proof.rs": "6941c7499d890555a5105fc5d8ad82c9bd8c4dea692ddba2cecaf66dc2a2d7cc"
+  },
+  "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+  "source_fields": {
+    "requirement": "description",
+    "implementation": "code",
+    "reference_spec": "spec",
+    "reference_proof": "verified"
+  },
+  "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+}

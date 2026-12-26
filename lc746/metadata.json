@@ -1,0 +1,32 @@
+{
+  "case_id": "lc746",
+  "source_dataset": "VeriContest",
+  "source_id": "lc746",
+  "entry": "min_cost_climbing_stairs",
+  "has_loop": true,
+  "provenance": "split",
+  "adapted": false,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 4,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "7609844985482b868c9c03216d9f2ace56713c1f3bd22777e7ea411e4c0d5dd8",
+    "implementation.rs": "c9799e7bd51e8168fb8563d8f324f17abf3908f3c9676b2c95f184ec7f98a9b5",
+    "reference_spec.rs": "2569f94ac32b950b041ef624b28871355254a265b0b8d349a279937d5c5b467c",
+    "reference_proof.rs": "e88db09468b8fbdd223b420a8eebad6c73c258d234d9e8a1fbf8ded93faa56a3"
+  },
+  "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+  "source_fields": {
+    "requirement": "description",
+    "implementation": "code",
+    "reference_spec": "spec",
+    "reference_proof": "verified"
+  },
+  "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+}

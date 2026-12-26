@@ -1,0 +1,644 @@
+{
+  "name": "verus-selfbuilt20",
+  "version": "2026-12-26",
+  "created": "2026-12-26",
+  "status": "draft_for_review",
+  "description": "20 Verus cases for studying specification/proof quality: natural-language requirement, implementation (correct or intentionally incorrect), reference specification and reference proof.",
+  "naming": {
+    "cf": "VeriContest / Codeforces case id",
+    "lc": "VeriContest / LeetCode case id",
+    "p": "CodeNet68 case id",
+    "csp": "CSP case id"
+  },
+  "source_datasets": {
+    "VeriContest": "requirements/code/spec/verified fields of the dataset",
+    "CodeNet68": "CodeNet68 problem statements; reference specs and proofs newly written",
+    "CSP": "CSP problem statements via Carina myCase9/myCase11/myCase12; reference specs and proofs newly written"
+  },
+  "composition": {
+    "VeriContest_split": 8,
+    "CodeNet_new_written": 9,
+    "CSP_new_written": 3,
+    "new_written_total": 12
+  },
+  "labels": {
+    "correct": 11,
+    "incorrect": 9
+  },
+  "loops": {
+    "with_loop": 9,
+    "without_loop": 11
+  },
+  "verification": {
+    "n": 20,
+    "n_ok": 20,
+    "failed": [],
+    "checked_on": "2026-12-26"
+  },
+  "cases": [
+    {
+      "case_id": "cf1348A",
+      "source_dataset": "VeriContest",
+      "source_id": "cf1348A",
+      "entry": "phoenix_balance_min_diff",
+      "has_loop": true,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 6,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "9a893b56e2ebf4a7f652cd2587edd4b9d46b45c0d83342fe09804b256f57bcbd",
+        "implementation.rs": "f79131c00e6fd1874cefdb431fe7240373a60aacb900bee66b5ddfa07557a58e",
+        "reference_spec.rs": "1b2082b3b2b9b895650bcd86704dff2faf48e830c9d9f0f91ad0848621a7e574",
+        "reference_proof.rs": "a3717ec721c6e66e1c6486f304f58cb089cf8208eb601bad48b37ebd05751691"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "cf2004C",
+      "source_dataset": "VeriContest",
+      "source_id": "cf2004C",
+      "entry": "optimal_score",
+      "has_loop": true,
+      "provenance": "split",
+      "adapted": false,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 3,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "6dc5749cdbbe1dca389814e2dce22f68a5e6369bf43f77a9a4dfc9e501590656",
+        "implementation.rs": "aa57c9aad64c50992d3d05b12c2982ca5076e61ad94c54a7366bf89b22ee77b2",
+        "reference_spec.rs": "0ea4c06fa33f767d7931394a0762fed3b30773ae034cd117d36391cf48005900",
+        "reference_proof.rs": "6a5fbe2b9d2900cae6f38adf67d1c73ef3505ae9318fbdc1541406472d8aa6fd"
+      },
+      "notes": "VeriContest verified 条目拆分；label=incorrect：题面未要求输入有序，但 reference_spec 的 requires 和 implementation 均假设 a 已按降序排列（starter code 会先排序）；2026-12-26 按题面复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "cf4A",
+      "source_dataset": "VeriContest",
+      "source_id": "cf4A",
+      "entry": "can_split_even",
+      "has_loop": false,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "572c0e28db835e90933b664968505560299c55546fcce1e2e4c8f4c43287c608",
+        "implementation.rs": "a0b77580eb5c3d0aebbb7cb32c362519c075365c81ce55ef4df1a8d4c0dfacad",
+        "reference_spec.rs": "2d80c01113ac0be421a199b6992c12a0c4837784f642b7d1fff7247485bb24af",
+        "reference_proof.rs": "f4e1ad80164e5efc5b0db37a6c04bae9496b2dc9c888110d59bdd29d126ae260"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "cf617A",
+      "source_dataset": "VeriContest",
+      "source_id": "cf617A",
+      "entry": "min_steps",
+      "has_loop": false,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "bf2af3da99f1b5c96580f00bf4ee47603fd375d35a6d9ec5a31435361cf9426e",
+        "implementation.rs": "398756db2550a0d555b7737fd4f4d189c4357a5fae8acf29e37054ece9a77511",
+        "reference_spec.rs": "13f0c980ff3ad2120e74d392611730385435038b1b69c4a0e315b031a94d34ba",
+        "reference_proof.rs": "036b210d07120aa91e6ede7506d9263bdd7aed35c0738f3d4a0bef6a65ff9d5e"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "csp_below_threshold",
+      "source_dataset": "CSP",
+      "source_id": "myCase11",
+      "entry": "below_threshold",
+      "has_loop": true,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 2,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "1204e6b834d9aa995b571c28f236963e03a2307cfa1771aab2117fa4ae534bb0",
+        "implementation.rs": "f3951059a951ff95d7687469c367d9543c1fc676bc29c934902e4ccc18ebf677",
+        "reference_spec.rs": "0c22d920932c362d2aba9d8eefb7985297db23c187ceadd0d445817997dc3c18",
+        "reference_proof.rs": "f90f817884e34d731e474c41fce40fc2fe6b2be6d400cc771d85d46ab2576202"
+      },
+      "notes": "CSP 题面来自 Carina myCase11；reference_spec/reference_proof 新写；人为错误实现：用 x > t 提前返回 false（边界应为 x >= t）；label=incorrect。",
+      "source_fields": {
+        "requirement": "req.txt",
+        "implementation": "1.rs"
+      }
+    },
+    {
+      "case_id": "csp_contains_k",
+      "source_dataset": "CSP",
+      "source_id": "myCase12",
+      "entry": "contains_k",
+      "has_loop": true,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 2,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "9faed6223236780a3f31b399d64be66532216ab9668841b993f192805e464cf2",
+        "implementation.rs": "6cf55970aabde33254dfd3268d1484de42227ea02472ea1ba112377f5c66d2b7",
+        "reference_spec.rs": "c61480eff625d53d6e5b165ea23d3e90baa20b4b6496014659a30cda6e578693",
+        "reference_proof.rs": "33d89e9cb75be32b2bb944bf42bf76cc213ac2d2e4cf5da9e12d42111d70faa8"
+      },
+      "notes": "CSP 题面来自 Carina myCase12；reference_spec/reference_proof 新写；人为错误实现：循环条件 i+1<len 漏最后一个元素；本数据集输入改为 Vec<i32>；label=incorrect。",
+      "source_fields": {
+        "requirement": "req.txt",
+        "implementation": "1.rs"
+      }
+    },
+    {
+      "case_id": "csp_total_candies",
+      "source_dataset": "CSP",
+      "source_id": "myCase9",
+      "entry": "total_candies",
+      "has_loop": true,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 4,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "65770ea19844500f9712cc5709513a62eba39ba692805daab1aba2f2a914ae36",
+        "implementation.rs": "ea9bbd18391928f01f0b6d1ee09086fb43dd1867d32e7410a87a4bfab84f2ae4",
+        "reference_spec.rs": "691616331cae63384519301a568c8cb5820bc89b45438963c8398a948e47d90d",
+        "reference_proof.rs": "ac9b8dd72f59fcc873b10e2866ac913800d6907bc0dc7464cdf6fc7511698452"
+      },
+      "notes": "CSP 题面来自 Carina myCase9；reference_spec/reference_proof 新写；人为错误实现：i<n 漏最后一项 n；label=incorrect。",
+      "source_fields": {
+        "requirement": "req.txt",
+        "implementation": "1.rs"
+      }
+    },
+    {
+      "case_id": "lc1025",
+      "source_dataset": "VeriContest",
+      "source_id": "lc1025",
+      "entry": "divisor_game",
+      "has_loop": false,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 9,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "4473a77089e0ddf4cc59e66c1dda4cfb7a0303a7f98f210a87bb166cd042cf67",
+        "implementation.rs": "4de6a7601267ac347a59420dbd6e939b41306b44eb9b6ab1f09a468dffd30e31",
+        "reference_spec.rs": "4b82de103d0ef549ec2fc5f51472894ee25888dfe766ef852d5e71af12dd0c1f",
+        "reference_proof.rs": "6941c7499d890555a5105fc5d8ad82c9bd8c4dea692ddba2cecaf66dc2a2d7cc"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "lc1884",
+      "source_dataset": "VeriContest",
+      "source_id": "lc1884",
+      "entry": "two_egg_drop",
+      "has_loop": true,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 4,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "8d54ba4a8c817a17cba15419b920d0b3297151ed6f3eec28430b60e3b534b5e7",
+        "implementation.rs": "062a6a941fd38490633be1a6b327b6e56e4bc5322a604e2873c8475b5b9dcb65",
+        "reference_spec.rs": "e1f5c4c4814f8a46e5ae3494e2cda61df7c59ced7d82ef1da29dec5fd519f082",
+        "reference_proof.rs": "c8bd2c4face626eccf71c65bbc1d710058a4e5a294288da0cbd54894d67b1524"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "lc476",
+      "source_dataset": "VeriContest",
+      "source_id": "lc476",
+      "entry": "find_complement",
+      "has_loop": true,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 17,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "15d4915bee030e67dc6b1af228f2fe94c2cff17f39f9e50d3ac3fd7f7e1c8187",
+        "implementation.rs": "6c0084b79912a24d3d55839e8b79b5067a051a5e2d967e561b98557f9c49ac5c",
+        "reference_spec.rs": "dd71f02c0261ff30d045f2d10dbddde9d56820b7636f460765c1330cbfe4d04e",
+        "reference_proof.rs": "e6bda587877e7aa388b545e7c28921ee03e0334297e0ea090e5b20cbd3c41588"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "lc746",
+      "source_dataset": "VeriContest",
+      "source_id": "lc746",
+      "entry": "min_cost_climbing_stairs",
+      "has_loop": true,
+      "provenance": "split",
+      "adapted": false,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 4,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "7609844985482b868c9c03216d9f2ace56713c1f3bd22777e7ea411e4c0d5dd8",
+        "implementation.rs": "c9799e7bd51e8168fb8563d8f324f17abf3908f3c9676b2c95f184ec7f98a9b5",
+        "reference_spec.rs": "2569f94ac32b950b041ef624b28871355254a265b0b8d349a279937d5c5b467c",
+        "reference_proof.rs": "e88db09468b8fbdd223b420a8eebad6c73c258d234d9e8a1fbf8ded93faa56a3"
+      },
+      "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+      "source_fields": {
+        "requirement": "description",
+        "implementation": "code",
+        "reference_spec": "spec",
+        "reference_proof": "verified"
+      },
+      "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+    },
+    {
+      "case_id": "p02952",
+      "source_dataset": "CodeNet68",
+      "source_id": "p02952",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "d3813b7ab8b15cfdb868159836c73cece31aa2e98131a7554cef91b5582ae3d6",
+        "implementation.rs": "1aa0dc98d4f871142d3e805896bc1745214a64dfb5a9da0f7113e1790eda401d",
+        "reference_spec.rs": "173035b90edca4b6305ba6b6df2ec080b5914a8d2c5b7ba541b0fda99e04f5fc",
+        "reference_proof.rs": "81b8d3d0b649ea574ea8682f73ee020bf8dc2d8bae29f4b26b52c0c3944d3fd3"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；2026-12-26 修正 n=100000 边界（奇位数计数改为 90909，不再把 100000 计入），参考证明已重验；label=correct。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03060",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03060",
+      "entry": "solve",
+      "has_loop": true,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 3,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "28a21aa3c0cd2f866098d439d63bc2d335b47bbd547669d3d95579c3f9daca28",
+        "implementation.rs": "2eb1f349e0addd5df65162a201d1d0613f0617e4b3e975536ac1ba2f4b865fa7",
+        "reference_spec.rs": "15a38f688bd9df338505d190cef1eae072b46319e2f80a7acf23790ae4e93718",
+        "reference_proof.rs": "b25a5bc846ecad70c01ba513cf7dbba70af4055ff4071df464daf770bb74dbcc"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；implementation 为按正差额累加的改写版；label=correct。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03284",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03284",
+      "entry": "resolve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "2008a4d89b0764a05812b8278fb7b83833dc3a87532f5c2832d1850a4dfdef4c",
+        "implementation.rs": "8d88cdf17aab65f5ca36ee6d1acfacb221014f57e3be6343fc816284ee3e1af7",
+        "reference_spec.rs": "d07897f8dd2172c11870eff28e503b63a95ceca5be42f81cc0631daa27a2ebe1",
+        "reference_proof.rs": "7aeae429659bd6e8d792b8847e576a7f81cac97abc217a0a835f2d622aeb81ec"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；人为错误实现：n % k <= 1 时返回 0（应为 n % k == 0 时返回 0）；label=incorrect。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03317",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03317",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "3c18a487d4115195ee4748f2f97adefe322e7e1a7923ba82b80f63a671913fa4",
+        "implementation.rs": "a8b85a8f78d2ba6c649e474cb6e2deeaf9b24853e2dbd635aa450e2fe96b1b5b",
+        "reference_spec.rs": "e6b6ff0011c076a9d39b34d6ecd9623bb65afaf96dc0df261a1f3ac0eda5a049",
+        "reference_proof.rs": "c119ebfb5433eae84b852e44075a7a7108953bb81807e3acdf45ef22573fd7df"
+      },
+      "notes": "题面来自 CodeNet68；reference_spec/reference_proof 新写；人为错误实现：返回 n/(k-1)（floor），应为 ceil((n-1)/(k-1))；label=incorrect。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03773",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03773",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "ecdcd71b3b2549f655b27b883ea929de92f7a55f424d4dea5c2b4daa832ee419",
+        "implementation.rs": "6588ca0394ca47421dfed9aef020f81b4291b012260e54326b590ef4f382c6d0",
+        "reference_spec.rs": "3af67877943522a518903a11578478866058e322e9f5714b65b495c67733c490",
+        "reference_proof.rs": "5fc008e30e009c7d7766829b5d18b5d6ef7d21858d8398db77ab0c8e524f1284"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；人为错误实现：(a+b+1) % 24（正确应为 (a+b) % 24）；label=incorrect。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03777",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03777",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "53d38f68533feeb85cc17508f7afe243f5634cd1a66ecf534fe01a2448b9b735",
+        "implementation.rs": "1e3c71d06a1e308cede1342e6a5d57cdfc829021aaa43c877b110168228c2031",
+        "reference_spec.rs": "db43f45e1cdcbf69dfc17f6959398cd4f83006a4ad41599259917b9d4e89a40a",
+        "reference_proof.rs": "17f22d3478f095c563c44bf168fb8c69df5db8391a3e7e97ae43c3ac1f33f729"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；label=correct。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03795",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03795",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 3,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "d8355ef2b16d8c486737dc59b735225f04da561d6470220ad5809781370f8745",
+        "implementation.rs": "11600fa5d3e6a3ff434c159c96989a890c26f6ae3db8056ca152c636987a18bb",
+        "reference_spec.rs": "b858098f879dfd44fa38405e9d39b01f367319b6bb6e54387786bf03f3c44ccd",
+        "reference_proof.rs": "54bcd7d4f86a988d2a3244230438b05ce934d092ca135cd115b838d4ac17ed71"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；人为错误实现：退款用 (n+1)/15（正确应为 n/15）；label=incorrect。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03844",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03844",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "correct",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "6fc9b0618fdc08bb162889b35d239f4aa8be0dd040f3e9692a184bec30f572f7",
+        "implementation.rs": "1fdb420cdf544af7eba9f1f2a9ee7cdc6a25415667b0c65534900ca68929212d",
+        "reference_spec.rs": "91f770863b92c9b6033e96c20e1d76a48b3ab47a4dac8c502ff2b005c13e1741",
+        "reference_proof.rs": "3b3a7f0374afdcf55f09b66e0a3ee94de73f0afa670e0bd1de8e00a997490e5e"
+      },
+      "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；label=correct。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    },
+    {
+      "case_id": "p03962",
+      "source_dataset": "CodeNet68",
+      "source_id": "p03962",
+      "entry": "solve",
+      "has_loop": false,
+      "provenance": "new-written",
+      "adapted": true,
+      "label": "incorrect",
+      "status": "draft_for_review",
+      "reference_verification": {
+        "ok": true,
+        "verified": 1,
+        "errors": 0,
+        "compile_error": false,
+        "timeout": false
+      },
+      "files": {
+        "requirement.md": "f77345cc2cba75e71ff350d47e247c21558c2c2336d4b9b30f1c9b10f7bb87df",
+        "implementation.rs": "8e28fd7ac2498d0611e28765a6a82f6cc270462bb6e3527bc767916f7e4a3b63",
+        "reference_spec.rs": "09287ba196880350120df7a7fe84576139920112c73ea0b7713fa725157e177c",
+        "reference_proof.rs": "5160706f49e29fc5b47635c89ec413996688c0b5f55abbc8163f68cce5fa3050"
+      },
+      "notes": "题面来自 CodeNet68；reference_spec/reference_proof 新写；人为错误实现：重复判断漏掉 a==c；label=incorrect。",
+      "source_fields": {
+        "requirement": "problem.md",
+        "implementation": "solution.rs"
+      }
+    }
+  ]
+}

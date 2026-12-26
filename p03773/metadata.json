@@ -1,0 +1,29 @@
+{
+  "case_id": "p03773",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03773",
+  "entry": "solve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "ecdcd71b3b2549f655b27b883ea929de92f7a55f424d4dea5c2b4daa832ee419",
+    "implementation.rs": "6588ca0394ca47421dfed9aef020f81b4291b012260e54326b590ef4f382c6d0",
+    "reference_spec.rs": "3af67877943522a518903a11578478866058e322e9f5714b65b495c67733c490",
+    "reference_proof.rs": "5fc008e30e009c7d7766829b5d18b5d6ef7d21858d8398db77ab0c8e524f1284"
+  },
+  "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；人为错误实现：(a+b+1) % 24（正确应为 (a+b) % 24）；label=incorrect。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

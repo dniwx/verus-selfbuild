@@ -1,0 +1,29 @@
+{
+  "case_id": "csp_below_threshold",
+  "source_dataset": "CSP",
+  "source_id": "myCase11",
+  "entry": "below_threshold",
+  "has_loop": true,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 2,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "1204e6b834d9aa995b571c28f236963e03a2307cfa1771aab2117fa4ae534bb0",
+    "implementation.rs": "f3951059a951ff95d7687469c367d9543c1fc676bc29c934902e4ccc18ebf677",
+    "reference_spec.rs": "0c22d920932c362d2aba9d8eefb7985297db23c187ceadd0d445817997dc3c18",
+    "reference_proof.rs": "f90f817884e34d731e474c41fce40fc2fe6b2be6d400cc771d85d46ab2576202"
+  },
+  "notes": "CSP 题面来自 Carina myCase11；reference_spec/reference_proof 新写；人为错误实现：用 x > t 提前返回 false（边界应为 x >= t）；label=incorrect。",
+  "source_fields": {
+    "requirement": "req.txt",
+    "implementation": "1.rs"
+  }
+}

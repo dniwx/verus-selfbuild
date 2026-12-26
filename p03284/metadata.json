@@ -1,0 +1,29 @@
+{
+  "case_id": "p03284",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03284",
+  "entry": "resolve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "2008a4d89b0764a05812b8278fb7b83833dc3a87532f5c2832d1850a4dfdef4c",
+    "implementation.rs": "8d88cdf17aab65f5ca36ee6d1acfacb221014f57e3be6343fc816284ee3e1af7",
+    "reference_spec.rs": "d07897f8dd2172c11870eff28e503b63a95ceca5be42f81cc0631daa27a2ebe1",
+    "reference_proof.rs": "7aeae429659bd6e8d792b8847e576a7f81cac97abc217a0a835f2d622aeb81ec"
+  },
+  "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；人为错误实现：n % k <= 1 时返回 0（应为 n % k == 0 时返回 0）；label=incorrect。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

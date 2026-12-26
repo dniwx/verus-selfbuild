@@ -1,0 +1,29 @@
+{
+  "case_id": "p03317",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03317",
+  "entry": "solve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "3c18a487d4115195ee4748f2f97adefe322e7e1a7923ba82b80f63a671913fa4",
+    "implementation.rs": "a8b85a8f78d2ba6c649e474cb6e2deeaf9b24853e2dbd635aa450e2fe96b1b5b",
+    "reference_spec.rs": "e6b6ff0011c076a9d39b34d6ecd9623bb65afaf96dc0df261a1f3ac0eda5a049",
+    "reference_proof.rs": "c119ebfb5433eae84b852e44075a7a7108953bb81807e3acdf45ef22573fd7df"
+  },
+  "notes": "题面来自 CodeNet68；reference_spec/reference_proof 新写；人为错误实现：返回 n/(k-1)（floor），应为 ceil((n-1)/(k-1))；label=incorrect。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

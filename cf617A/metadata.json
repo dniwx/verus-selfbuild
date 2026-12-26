@@ -1,0 +1,32 @@
+{
+  "case_id": "cf617A",
+  "source_dataset": "VeriContest",
+  "source_id": "cf617A",
+  "entry": "min_steps",
+  "has_loop": false,
+  "provenance": "split",
+  "adapted": false,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "bf2af3da99f1b5c96580f00bf4ee47603fd375d35a6d9ec5a31435361cf9426e",
+    "implementation.rs": "398756db2550a0d555b7737fd4f4d189c4357a5fae8acf29e37054ece9a77511",
+    "reference_spec.rs": "13f0c980ff3ad2120e74d392611730385435038b1b69c4a0e315b031a94d34ba",
+    "reference_proof.rs": "036b210d07120aa91e6ede7506d9263bdd7aed35c0738f3d4a0bef6a65ff9d5e"
+  },
+  "notes": "VeriContest verified 条目拆分：requirement/implementation 取 description/code，reference_spec/reference_proof 取 spec/verified；2026-12-26 按题面人工复核 label=correct，待独立复核。",
+  "source_fields": {
+    "requirement": "description",
+    "implementation": "code",
+    "reference_spec": "spec",
+    "reference_proof": "verified"
+  },
+  "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "p03777",
+  "source_dataset": "CodeNet68",
+  "source_id": "p03777",
+  "entry": "solve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "53d38f68533feeb85cc17508f7afe243f5634cd1a66ecf534fe01a2448b9b735",
+    "implementation.rs": "1e3c71d06a1e308cede1342e6a5d57cdfc829021aaa43c877b110168228c2031",
+    "reference_spec.rs": "db43f45e1cdcbf69dfc17f6959398cd4f83006a4ad41599259917b9d4e89a40a",
+    "reference_proof.rs": "17f22d3478f095c563c44bf168fb8c69df5db8391a3e7e97ae43c3ac1f33f729"
+  },
+  "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；label=correct。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

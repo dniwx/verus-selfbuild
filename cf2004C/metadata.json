@@ -1,0 +1,32 @@
+{
+  "case_id": "cf2004C",
+  "source_dataset": "VeriContest",
+  "source_id": "cf2004C",
+  "entry": "optimal_score",
+  "has_loop": true,
+  "provenance": "split",
+  "adapted": false,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 3,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "6dc5749cdbbe1dca389814e2dce22f68a5e6369bf43f77a9a4dfc9e501590656",
+    "implementation.rs": "aa57c9aad64c50992d3d05b12c2982ca5076e61ad94c54a7366bf89b22ee77b2",
+    "reference_spec.rs": "0ea4c06fa33f767d7931394a0762fed3b30773ae034cd117d36391cf48005900",
+    "reference_proof.rs": "6a5fbe2b9d2900cae6f38adf67d1c73ef3505ae9318fbdc1541406472d8aa6fd"
+  },
+  "notes": "VeriContest verified 条目拆分；label=incorrect：题面未要求输入有序，但 reference_spec 的 requires 和 implementation 均假设 a 已按降序排列（starter code 会先排序）；2026-12-26 按题面复核。",
+  "source_fields": {
+    "requirement": "description",
+    "implementation": "code",
+    "reference_spec": "spec",
+    "reference_proof": "verified"
+  },
+  "input_note": "2026-12-26 added `pub struct Solution;` to implementation.rs for the Carina runner."
+}

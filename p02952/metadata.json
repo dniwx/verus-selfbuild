@@ -1,0 +1,29 @@
+{
+  "case_id": "p02952",
+  "source_dataset": "CodeNet68",
+  "source_id": "p02952",
+  "entry": "solve",
+  "has_loop": false,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "correct",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 1,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "d3813b7ab8b15cfdb868159836c73cece31aa2e98131a7554cef91b5582ae3d6",
+    "implementation.rs": "1aa0dc98d4f871142d3e805896bc1745214a64dfb5a9da0f7113e1790eda401d",
+    "reference_spec.rs": "173035b90edca4b6305ba6b6df2ec080b5914a8d2c5b7ba541b0fda99e04f5fc",
+    "reference_proof.rs": "81b8d3d0b649ea574ea8682f73ee020bf8dc2d8bae29f4b26b52c0c3944d3fd3"
+  },
+  "notes": "CodeNet68 题面；reference_spec/reference_proof 新写；2026-12-26 修正 n=100000 边界（奇位数计数改为 90909，不再把 100000 计入），参考证明已重验；label=correct。",
+  "source_fields": {
+    "requirement": "problem.md",
+    "implementation": "solution.rs"
+  }
+}

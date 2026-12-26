@@ -1,0 +1,29 @@
+{
+  "case_id": "csp_contains_k",
+  "source_dataset": "CSP",
+  "source_id": "myCase12",
+  "entry": "contains_k",
+  "has_loop": true,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 2,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "9faed6223236780a3f31b399d64be66532216ab9668841b993f192805e464cf2",
+    "implementation.rs": "6cf55970aabde33254dfd3268d1484de42227ea02472ea1ba112377f5c66d2b7",
+    "reference_spec.rs": "c61480eff625d53d6e5b165ea23d3e90baa20b4b6496014659a30cda6e578693",
+    "reference_proof.rs": "33d89e9cb75be32b2bb944bf42bf76cc213ac2d2e4cf5da9e12d42111d70faa8"
+  },
+  "notes": "CSP 题面来自 Carina myCase12；reference_spec/reference_proof 新写；人为错误实现：循环条件 i+1<len 漏最后一个元素；本数据集输入改为 Vec<i32>；label=incorrect。",
+  "source_fields": {
+    "requirement": "req.txt",
+    "implementation": "1.rs"
+  }
+}

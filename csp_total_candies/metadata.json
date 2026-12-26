@@ -1,0 +1,29 @@
+{
+  "case_id": "csp_total_candies",
+  "source_dataset": "CSP",
+  "source_id": "myCase9",
+  "entry": "total_candies",
+  "has_loop": true,
+  "provenance": "new-written",
+  "adapted": true,
+  "label": "incorrect",
+  "status": "draft_for_review",
+  "reference_verification": {
+    "ok": true,
+    "verified": 4,
+    "errors": 0,
+    "compile_error": false,
+    "timeout": false
+  },
+  "files": {
+    "requirement.md": "65770ea19844500f9712cc5709513a62eba39ba692805daab1aba2f2a914ae36",
+    "implementation.rs": "ea9bbd18391928f01f0b6d1ee09086fb43dd1867d32e7410a87a4bfab84f2ae4",
+    "reference_spec.rs": "691616331cae63384519301a568c8cb5820bc89b45438963c8398a948e47d90d",
+    "reference_proof.rs": "ac9b8dd72f59fcc873b10e2866ac913800d6907bc0dc7464cdf6fc7511698452"
+  },
+  "notes": "CSP 题面来自 Carina myCase9；reference_spec/reference_proof 新写；人为错误实现：i<n 漏最后一项 n；label=incorrect。",
+  "source_fields": {
+    "requirement": "req.txt",
+    "implementation": "1.rs"
+  }
+}
