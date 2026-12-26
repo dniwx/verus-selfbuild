@@ -1,6 +1,6 @@
 # Format and naming audit — 2026-12-26
 
-Scope: the 20-case `verus-selfbuilt20` draft. This audit checked structure, naming, metadata consistency, and re-ran the reference proofs. It is not an independent semantic review.
+Scope: the 20-case `verus-selfbuild` draft. This audit checked structure, naming, metadata consistency, and re-ran the reference proofs. It is not an independent semantic review.
 
 ## What changed
 

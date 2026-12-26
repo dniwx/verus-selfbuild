@@ -1,4 +1,6 @@
-# verus-selfbuilt20
+# verus-selfbuild
+
+Repository: <https://github.com/wind-666-max/verus-selfbuild>
 
 A 20-case Verus dataset for studying how natural-language requirements, executable implementations, and formal specifications align. The current release is a **draft for review** (2026-12-26).
 
@@ -86,4 +88,4 @@ For CodeNet68 and CSP cases, `source_fields` names the source statement and impl
 
 ## Status
 
-`draft_for_review`: format and file naming were audited on 2026-12-26; semantic labels and fidelity still need independent human review before the dataset is treated as a benchmark. The companion weekly report reports Carina runs on this set, but those results are not part of the dataset files.
+`draft_for_review`: format and file naming were audited on 2026-12-26; see [FORMAT-AUDIT.md](FORMAT-AUDIT.md). Semantic labels and fidelity still need independent human review before the dataset is treated as a benchmark. The companion weekly report reports Carina runs on this set, but those results are not part of the dataset files.
